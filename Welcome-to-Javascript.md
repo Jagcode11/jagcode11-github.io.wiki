@@ -1,6 +1,6 @@
 Lets get Rocking
 # [Class1](https://github.com/Jagcode11/jagcode11-github.io/wiki/Class-1)
-# [Class2](#ok)
+# [[Class2](# ok)]
 # Class3
 
 
@@ -248,6 +248,6 @@ There are many variations of passages of Lorem Ipsum available, but the majority
 
 
 
-#Ok
+# ok
 
 Did it scroll
